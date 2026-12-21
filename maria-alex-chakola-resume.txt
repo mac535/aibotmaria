@@ -1,0 +1,63 @@
+MARIA ALEX CHAKOLA
+Software Engineer | AI-Assisted Development | Full-Stack Developer
+Kochi | +91 8078907618 | mariaalexchakola@gmail.com | linkedin.com/in/maria-alex-chakola-090005292 | github.com/mac535
+
+PROFESSIONAL SUMMARY
+Detail-oriented IT undergraduate at CUSAT (GPA 8.75) with hands-on experience in full-stack web development, mobile app development, and IoT systems. Proven track record across 4 internships — including robotics and app development — and multiple hackathon wins. Proficient in Java, JavaScript/Node.js, React, Flutter, and SQL/NoSQL databases. Currently a Web Developer Intern at Curiefy, building and maintaining a portal for Kerala's government schools.
+
+EDUCATION
+B.Tech in Information Technology | Aug 2023 – Present
+Cochin University of Science and Technology (CUSAT) | Aggregate GPA: 8.75
+Relevant Coursework: Software Engineering, Agile Project Methodology, Software Design & Architecture, DBMS, DSA, OOP
+Higher Secondary (12th) | Hari Sri Vidya Nidhi School, Thrissur | Topper in Computer Science (Java) – 100% (2023) | 87.6%
+
+TECHNICAL SKILLS
+Languages: Java (OOP, DSA), JavaScript, Python, PHP, C, C++, Dart
+Frontend / Backend: HTML5, CSS3, Flutter (mobile) / Node.js, REST APIs, Firebase, PHP
+Databases: MySQL/SQL, MongoDB, Firebase Realtime DB
+Tools: Git/GitHub, Docker, Kubernetes, Jenkins (CI/CD workshop), AWS (EC2, S3), MATLAB, Microsoft Office
+SDLC & Delivery: SDLC, Agile methodology, application implementation & deployment, technical documentation (SRS)
+AI-Assisted Development: Antigravity, Claude, Gemini, prompt engineering, Gemini API integration
+Secure Coding: JWT authentication, input validation (Zod), role-based access control
+Testing & Troubleshooting: Manual testing, API testing (Postman), debugging, troubleshooting live user issues, data validation
+Keen to Explore: Unit testing frameworks, HLD/DLD design documentation
+
+PROFESSIONAL EXPERIENCE
+Web Developer Intern | Curiefy | Jun 2026 – Present
+- Built a full-stack government school portal (React, Node.js, PostgreSQL) supporting Kerala's Stream Hub initiative across districts.
+- Implemented role-based access for Experts and Admins managing BRC-level attendance tracking and stock verification across assigned schools.
+- Translated user needs into the Admin/Expert access split, which shaped the final product design.
+- Deployed the portal on AWS (EC2, S3); maintain it live, fixing errors reported by its 23 Stream Hub expert users.
+- Validate and track expert file uploads to keep records complete and accurate, as expert payments depend on them.
+- Test and debug portal features; secured the application with JWT authentication and Zod input validation.
+
+Game Development Intern | RexTech Studios | May 2025 – Jun 2025
+- Built animations and UI enhancements; contributed to cross-functional technical areas beyond core game dev.
+
+Robotics Software Intern | Horizon, CUSAT | Mar 2025 – Jun 2025
+- Developed rover mapping and control systems using ROS2, LIDAR, and ZED2 depth cameras.
+
+App Development Intern | Keltron, Kochi | May 2024 – Jun 2024
+- Delivered a fully functional cross-platform To-Do productivity app in Flutter/Dart with MVC architecture.
+
+PROJECTS
+SHACA – Community Tool Rental App | Flutter, Dart, Firebase
+- Cross-platform mobile app enabling gated-community residents to list, discover, and borrow tools from neighbours.
+- Implemented real-time database, authentication, cloud storage, availability tracking, and request/approval flows.
+
+Attendance Tracker | React, Firebase, ESP32 (IoT)
+- Real-time IoT attendance system with a React frontend and Firebase backend, with ESP32 hardware integration.
+
+E-Vote System | JavaScript, Gun.js | 1st Prize – Incepto Hackathon
+- Decentralized, tamper-proof e-voting system using Gun.js for real-time distributed data sync; beat 20+ competing teams.
+
+Lifestyle Chatbot | Python, Gemini API
+- Habit-tracking and mental well-being chatbot with a modular Python backend powered by the Gemini API.
+- Built during Tink-Her-Hack at TinkerHub — demonstrated strong prompt engineering and API integration skills.
+
+CERTIFICATIONS & ACHIEVEMENTS
+- Full Stack Open – University of Helsinki; Data Science & Engineering – IIT Madras, NPTEL; DevOps Workshop – CUSAT
+- GHCI Student Scholar – Selected for the Grace Hopper Celebration India Scholarship; Leadership – Junior School Captain
+
+CLUBS & ACTIVITIES
+SEDS CUSAT – Tech Team | TEDx CUSAT – Sponsorship Team | Vibhava – Executive Committee | Hack Europa – Organiser

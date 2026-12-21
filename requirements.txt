@@ -1,0 +1,7 @@
+groq
+chromadb
+model2vec
+tokenizers<1.0.0
+pypdf
+python-dotenv
+
